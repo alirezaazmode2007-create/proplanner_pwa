@@ -5,7 +5,7 @@ PWA برنامه‌ریزی روزانه و ماهانه شمسی — مدیری
 ## آدرس نهایی
 
 ```
-https://<username>.github.io/<repo-name>/
+https://alirezaazmode2007-create.github.io/proplanner_pwa/
 ```
 
 ## Deploy
